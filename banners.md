@@ -343,4 +343,8 @@ and PAM3 Analysis*
 (JK, 21 Apr 2026)
 ![](../images/rb.jpg)
 
+*Sunset over Golden Gate Bridge from the California Zephyr*
+(JK, 28 Nov 2026)
+![](../images/gg.jpg)
+
 <hr>
