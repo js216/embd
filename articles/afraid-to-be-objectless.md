@@ -2,6 +2,7 @@
 title: Afraid to Be Objectless: Notes on Fairbairn
 author: Jakob Kastelic
 date: 9 Nov 2026
+modified: 3 Dec 2026
 topic: Psychology
 description: >
    Notes on W. R. D. Fairbairn's object relations theory, with a personal
@@ -44,8 +45,8 @@ this person, it is not possible, or it appears not possible, to sever ties with
 the bad object. Instead, the soul rephrases the unavailability as a consequence
 of its own intrinsic badness, transferring the blame from the object to itself.
 This results in a "split self", a civil war of the soul, where one blames
-themselves for having simple human needs, and comes to a set of odd beliefs
-where having these needs is the cause of other people not fulfilling them.
+oneself for having simple human needs, and comes to a set of odd beliefs where
+having these needs is the cause of other people not fulfilling them.
 
 In Fairbairn's own words:
 
@@ -84,12 +85,14 @@ Fairbairn's own image for the moral defense is striking:
 > have no sense of security and no hope of redemption.[^fb-sinner]
 
 What is the nature of the fear that keeps one bound to a bad object and which
-creates the need for the moral defense? In the course of a normal development,
-one would not have a need to internalize the object; it's a defensive move that
-renders it more amenable to control. One would also have been left with an
-impression that good objects are in fact abundant in one's environment and would
-have no trouble recognizing them and rejecting those that do not meet the
-minimum standards for what it takes to be a good object.
+creates the need for the moral defense? For Fairbairn, internalizing the object
+is a defensive move that renders it more amenable to control, so in an ideal
+development, free of frustration, one would not need to do it. (Celani
+disagrees: everyone internalizes good and bad experiences alike, and what varies
+is only how much of the bad there is.[^c25-int]) One would also have been left
+with an impression that good objects are in fact abundant in one's environment
+and would have no trouble recognizing them and rejecting those that do not meet
+the minimum standards for what it takes to be a good object.
 
 Instead, if one has internalized a bad object which provides little by way of
 emotional support, then the temptation is to whitewash it to make it appear
@@ -119,7 +122,12 @@ turned inwards and contained in the antilibidinal ego. Conversely, the libidinal
 ego contains all the positive feelings of excitement, attraction, love, etc.,
 towards the exciting object.
 
-Altogether, these are Fairbairn's 4 unconscious entities: antilibidinal ego,
+What remains of the self after these two split off is the central ego, the
+conscious, everyday self. It keeps as its partner what remains of the object
+once the exciting and rejecting parts are gone: the ideal object. It is the
+central ego that pushes the other four out of awareness.
+
+Altogether, these are Fairbairn's four unconscious entities: antilibidinal ego,
 rejecting object, libidinal ego, exciting object.[^c-intro] Let's give them
 names: Al and Lib.
 
@@ -308,6 +316,10 @@ in any of them.
 
 [^fb-sinner]: Ibid., ch. III, "The Repression and the Return of Bad Objects
     (with Special Reference to the 'War Neuroses')" (1943), p. 66.
+
+[^c25-int]: Fairbairn 1952, ch. IV (1944), p. 93n. David P. Celani: *Ronald
+    Fairbairn: A Contemporary Introduction*. Routledge, 2025, pp. 63--64,
+    80--83.
 
 [^c-intro]: David P. Celani: *Fairbairn's Object Relations Theory in the
     Clinical Setting*. Columbia University Press, 2010, Introduction.
